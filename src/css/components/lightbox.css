@@ -21,9 +21,9 @@ img[data-full-img] {
 }
 
 dialog#lightbox::backdrop {
-  animation: _______ 3s;
+  animation: fondu 3s;
 }
-@keyframes ________ {
+@keyframes fondu {
   from {
     opacity: 0;
   }
