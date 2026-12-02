@@ -12,9 +12,9 @@ img[data-full-img] {
     background: transparent;
 }
 #lightbox[open] {
-  animation: ________ 600ms;
+  animation: zoom 600ms;
 }
-@keyframes ________ {
+@keyframes zoom {
   from {
     transform: scale(0.1);
   }
