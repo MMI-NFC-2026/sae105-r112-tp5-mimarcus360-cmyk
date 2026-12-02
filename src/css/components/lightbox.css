@@ -7,9 +7,10 @@ img[data-full-img] {
 }
 
 #lightbox {
-    padding: 0;
-    border: none;
-    background: transparent;
+    padding: 28px;
+    border: 2px solid darkblue;
+    border-radius: 10px;
+    background: white;
 }
 #lightbox[open] {
   animation: zoom 600ms;
